@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "clerk-nextjs-patterns": {
+      "commit": "f25dff657c833aba94556b4b117272c1975e04f5",
+      "computedHash": "838c8b8f8b127bfe967d2429381f7d4bf77f37506e17b9bd2499bce4805a4a63",
+      "skillPath": "skills/clerk-nextjs-patterns/SKILL.md",
+      "source": "clerk/skills",
+      "sourceType": "github"
+    },
+    "shadcn": {
+      "commit": "e6e247e855b0a72d056db5645541a39399ddf6da",
+      "computedHash": "837ecde5b9364a0fd9b8c422c00476e7b3e962d94d6380d6a203d5b6913463ed",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "source": "shadcn-ui/ui",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
